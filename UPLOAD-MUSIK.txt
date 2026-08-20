@@ -1,0 +1,2 @@
+Tambahkan file musik milikmu sendiri bernama: Mengejar Mimpi.mp3
+Letakkan file tersebut sejajar dengan index.html.
